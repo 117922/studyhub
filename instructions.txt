@@ -1,0 +1,52 @@
+StudyHub 网站使用说明
+========================
+
+【快速启动（推荐）】
+1. 右键点击 start_server.bat
+2. 选择"以管理员身份运行"
+3. 等待服务器启动
+4. 打开浏览器访问：http://xzh117922
+   或访问：http://www.xzh117922.com
+
+【手动启动方法】
+1. 在此文件夹内按住 Shift + 右键
+2. 选择"在此处打开命令窗口"
+3. 输入：python -m http.server 80
+4. 浏览器访问：http://localhost
+
+【自定义域名说明】
+- 运行 start_server.bat 会自动设置本地域名
+- 域名 xzh117922 仅在本机有效
+- 仅用于本地展示和作业演示
+
+【文件清单】
+- index.html - 首页
+- about.html - 关于本站
+- subjects.html - 学科分类
+- resources.html - 学习资源
+- notes.html - 学习笔记
+- tips.html - 学习技巧
+- contact.html - 联系我们
+- subject_math.html - 数学学科
+- subject_english.html - 英语学科
+- subject_chinese.html - 语文学科
+- subject_physics.html - 物理学科
+- subject_chemistry.html - 化学学科
+- resource_books.html - 推荐书籍
+- resource_tools.html - 学习工具
+- note_cornell.html - 康奈尔笔记法
+- time_management.html - 番茄工作法
+- css/style.css - 样式文件
+- readme.doc - 作品说明文档
+- start_server.bat - 一键启动服务器
+
+【注意事项】
+1. 服务器窗口不要关闭
+2. 按 Ctrl+C 停止服务器
+3. 如无法启动请先安装Python
+4. Python下载：www.python.org
+
+========================
+姓 名：_______________
+学 号：_______________
+日 期：2024年6月
